@@ -1,4 +1,4 @@
-Welcome to the wiki3d wiki!
+Wiki3D pretende ser un sitiopara recopilar información sobre el uso de las impresoras 3D en educación.
 
 
-Ejemplo de [usos de imresión 3D en educación](http://www3.gobiernodecanarias.org/medusa/ecoescuela/3d/impresion-3d/como-funciona/propuestas-de-uso-educativo-de-la-impresion-3d/#): 
+Del Gobierno de Canarias: ejemplos de [uso de impresión 3D en educación](http://www3.gobiernodecanarias.org/medusa/ecoescuela/3d/impresion-3d/como-funciona/propuestas-de-uso-educativo-de-la-impresion-3d/#)
