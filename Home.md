@@ -14,4 +14,4 @@ Wiki3D pretende ser un sitio para recopilar información sobre el uso de las imp
 
 * [Instructables/Teachers](https://www.instructables.com/teachers/)
 
-** [How to Teach Math Using Tinkercad and Fusion 360](https://www.instructables.com/id/So-You-Want-to-Teach-Math-Using-3D-Design/)
+* [How to Teach Math Using Tinkercad and Fusion 360](https://www.instructables.com/id/So-You-Want-to-Teach-Math-Using-3D-Design/)
