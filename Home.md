@@ -12,3 +12,5 @@ https://s3.amazonaws.com/academia.edu.documents/34056590/3D_Printing.pdf?AWSAcce
 
 
 [Back to the Future: 3D Printing and the Future of Math Education](https://resourced.prometheanworld.com/use-3d-printers-classroom/)
+
+[Open Labware: 3-D Printing Your Own Lab Equipment](https://journals.plos.org/plosbiology/article/figure?id=10.1371/journal.pbio.1002086.t001)
