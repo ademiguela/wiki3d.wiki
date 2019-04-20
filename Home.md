@@ -13,3 +13,5 @@ Wiki3D pretende ser un sitio para recopilar información sobre el uso de las imp
 * [Open Labware: 3-D Printing Your Own Lab Equipment](https://journals.plos.org/plosbiology/article/figure?id=10.1371/journal.pbio.1002086.t001)
 
 * [Instructables/Teachers](https://www.instructables.com/teachers/)
+
+** [How to Teach Math Using Tinkercad and Fusion 360](https://www.instructables.com/id/So-You-Want-to-Teach-Math-Using-3D-Design/)
