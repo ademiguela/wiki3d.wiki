@@ -10,3 +10,5 @@ Del Gobierno de Canarias: ejemplos de [uso de impresión 3D en educación](http:
 
 https://s3.amazonaws.com/academia.edu.documents/34056590/3D_Printing.pdf?AWSAccessKeyId=AKIAIWOWYYGZ2Y53UL3A&Expires=1555416085&Signature=gPBGz7wbnBIoU9T%2BzNSjWigcudM%3D&response-content-disposition=inline%3B%20filename%3DThe_Impact_and_Application_of_3D_Printin.pdf
 
+
+[Back to the Future: 3D Printing and the Future of Math Education](https://resourced.prometheanworld.com/use-3d-printers-classroom/)
